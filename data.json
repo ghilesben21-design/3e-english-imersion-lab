@@ -1,0 +1,778 @@
+[
+  {
+    "id": 1,
+    "en": "Just to give you some context...",
+    "fr": "Juste pour vous donner un peu de contexte...",
+    "cat": "Meeting",
+    "example": "Just to give you some context, the customer is currently using the existing solution.",
+    "level": 1
+  },
+  {
+    "id": 2,
+    "en": "The objective today is to understand your current setup.",
+    "fr": "L’objectif aujourd’hui est de comprendre votre configuration actuelle.",
+    "cat": "Migration",
+    "example": "The objective today is to understand your current setup before discussing the migration.",
+    "level": 1
+  },
+  {
+    "id": 3,
+    "en": "We need to identify any potential gaps.",
+    "fr": "Nous devons identifier les éventuels écarts.",
+    "cat": "Migration",
+    "example": "We need to identify any potential gaps between the current and target workflows.",
+    "level": 1
+  },
+  {
+    "id": 4,
+    "en": "From our side, we'll check this internally.",
+    "fr": "De notre côté, nous allons vérifier cela en interne.",
+    "cat": "Meeting",
+    "example": "From our side, we'll check this internally and come back to you.",
+    "level": 1
+  },
+  {
+    "id": 5,
+    "en": "What does your current workflow look like?",
+    "fr": "À quoi ressemble votre processus actuel ?",
+    "cat": "Discovery",
+    "example": "Could you walk me through what your current workflow looks like?",
+    "level": 1
+  },
+  {
+    "id": 6,
+    "en": "Which workflows are still manual?",
+    "fr": "Quels processus sont encore manuels ?",
+    "cat": "Discovery",
+    "example": "We'd like to understand which workflows are still manual today.",
+    "level": 1
+  },
+  {
+    "id": 7,
+    "en": "This allows you to reduce manual effort.",
+    "fr": "Cela vous permet de réduire les tâches manuelles.",
+    "cat": "Value",
+    "example": "Automation can reduce manual effort and improve accuracy.",
+    "level": 1
+  },
+  {
+    "id": 8,
+    "en": "We want to ensure a smooth transition.",
+    "fr": "Nous voulons garantir une transition fluide.",
+    "cat": "Migration",
+    "example": "We want to ensure a smooth transition to the target platform.",
+    "level": 1
+  },
+  {
+    "id": 9,
+    "en": "This works slightly differently in the new platform.",
+    "fr": "Cela fonctionne un peu différemment dans la nouvelle plateforme.",
+    "cat": "Product",
+    "example": "This functionality works slightly differently in the new platform.",
+    "level": 1
+  },
+  {
+    "id": 10,
+    "en": "Would that work for you?",
+    "fr": "Est-ce que cela vous conviendrait ?",
+    "cat": "Negotiation",
+    "example": "We could schedule a follow-up next week. Would that work for you?",
+    "level": 1
+  },
+  {
+    "id": 11,
+    "en": "Let me explain the rationale behind this.",
+    "fr": "Laissez-moi vous expliquer la logique derrière cela.",
+    "cat": "Negotiation",
+    "example": "I understand your concern. Let me explain the rationale behind the increase.",
+    "level": 1
+  },
+  {
+    "id": 12,
+    "en": "What are the main challenges today?",
+    "fr": "Quels sont les principaux défis aujourd’hui ?",
+    "cat": "Discovery",
+    "example": "What are the main challenges in your current process?",
+    "level": 1
+  },
+  {
+    "id": 13,
+    "en": "At this stage, I can't confirm the exact timeline.",
+    "fr": "À ce stade, je ne peux pas confirmer le calendrier exact.",
+    "cat": "Product",
+    "example": "At this stage, I can't confirm the exact timeline, but I can check internally.",
+    "level": 1
+  },
+  {
+    "id": 14,
+    "en": "In terms of next steps...",
+    "fr": "Concernant les prochaines étapes...",
+    "cat": "Next steps",
+    "example": "In terms of next steps, we'll review the open questions and follow up.",
+    "level": 1
+  },
+  {
+    "id": 15,
+    "en": "We want to deliver more value to the customer.",
+    "fr": "Nous voulons apporter davantage de valeur au client.",
+    "cat": "Value",
+    "example": "The goal is to improve adoption and deliver more value to the customer.",
+    "level": 1
+  },
+  {
+    "id": 16,
+    "en": "Just to make sure I understand...",
+    "fr": "Juste pour m’assurer que j’ai bien compris...",
+    "cat": "Clarification",
+    "example": "Just to make sure I understand, this step is still manual today?",
+    "level": 1
+  },
+  {
+    "id": 17,
+    "en": "If I understand correctly...",
+    "fr": "Si je comprends bien...",
+    "cat": "Clarification",
+    "example": "If I understand correctly, your main concern is the timing.",
+    "level": 1
+  },
+  {
+    "id": 18,
+    "en": "Could you clarify that?",
+    "fr": "Pourriez-vous préciser ce point ?",
+    "cat": "Clarification",
+    "example": "Could you clarify what you mean by the current process?",
+    "level": 1
+  },
+  {
+    "id": 19,
+    "en": "Could you give us an example?",
+    "fr": "Pourriez-vous nous donner un exemple ?",
+    "cat": "Discovery",
+    "example": "Could you give us an example of how your team handles this today?",
+    "level": 1
+  },
+  {
+    "id": 20,
+    "en": "Could you walk me through that?",
+    "fr": "Pourriez-vous m’expliquer cela étape par étape ?",
+    "cat": "Discovery",
+    "example": "Could you walk me through that process?",
+    "level": 1
+  },
+  {
+    "id": 21,
+    "en": "What would you like to improve?",
+    "fr": "Qu’aimeriez-vous améliorer ?",
+    "cat": "Discovery",
+    "example": "What would you like to improve in the current workflow?",
+    "level": 2
+  },
+  {
+    "id": 22,
+    "en": "What does success look like for you?",
+    "fr": "À quoi ressemble la réussite pour vous ?",
+    "cat": "Discovery",
+    "example": "What does success look like for you after implementation?",
+    "level": 2
+  },
+  {
+    "id": 23,
+    "en": "How important is this for your team?",
+    "fr": "À quel point cela est-il important pour votre équipe ?",
+    "cat": "Discovery",
+    "example": "How important is this capability for your team?",
+    "level": 2
+  },
+  {
+    "id": 24,
+    "en": "What is your timeline?",
+    "fr": "Quel est votre calendrier ?",
+    "cat": "Discovery",
+    "example": "What is your timeline for this project?",
+    "level": 2
+  },
+  {
+    "id": 25,
+    "en": "This allows you to...",
+    "fr": "Cela vous permet de...",
+    "cat": "Product",
+    "example": "This allows you to centralize the process.",
+    "level": 2
+  },
+  {
+    "id": 26,
+    "en": "You will be able to...",
+    "fr": "Vous pourrez...",
+    "cat": "Product",
+    "example": "You will be able to access additional capabilities.",
+    "level": 2
+  },
+  {
+    "id": 27,
+    "en": "The main benefit is...",
+    "fr": "Le principal avantage est...",
+    "cat": "Value",
+    "example": "The main benefit is that you save time.",
+    "level": 2
+  },
+  {
+    "id": 28,
+    "en": "The main difference is...",
+    "fr": "La principale différence est...",
+    "cat": "Product",
+    "example": "The main difference is how the workflow is managed.",
+    "level": 2
+  },
+  {
+    "id": 29,
+    "en": "The approach is slightly different.",
+    "fr": "L’approche est légèrement différente.",
+    "cat": "Product",
+    "example": "The approach is slightly different in the new platform.",
+    "level": 2
+  },
+  {
+    "id": 30,
+    "en": "However, there are additional capabilities available.",
+    "fr": "Cependant, des fonctionnalités supplémentaires sont disponibles.",
+    "cat": "Product",
+    "example": "However, there are additional capabilities available in the new platform.",
+    "level": 2
+  },
+  {
+    "id": 31,
+    "en": "That's a good question.",
+    "fr": "C’est une bonne question.",
+    "cat": "Meeting",
+    "example": "That's a good question. Let me check that internally.",
+    "level": 2
+  },
+  {
+    "id": 32,
+    "en": "I don't want to give you the wrong information.",
+    "fr": "Je ne veux pas vous donner une information erronée.",
+    "cat": "Meeting",
+    "example": "I don't want to give you the wrong information, so I'll confirm this internally.",
+    "level": 2
+  },
+  {
+    "id": 33,
+    "en": "I'll confirm that with our technical team.",
+    "fr": "Je vais le confirmer avec notre équipe technique.",
+    "cat": "Meeting",
+    "example": "I'll confirm that with our technical team and follow up.",
+    "level": 2
+  },
+  {
+    "id": 34,
+    "en": "Let me take that as an action item.",
+    "fr": "Je vais prendre ce point comme action à suivre.",
+    "cat": "Next steps",
+    "example": "Let me take that as an action item and come back to you.",
+    "level": 2
+  },
+  {
+    "id": 35,
+    "en": "We'll follow up after the meeting.",
+    "fr": "Nous ferons le suivi après la réunion.",
+    "cat": "Next steps",
+    "example": "We'll follow up after the meeting with the open points.",
+    "level": 2
+  },
+  {
+    "id": 36,
+    "en": "We'll come back to you on that.",
+    "fr": "Nous reviendrons vers vous sur ce point.",
+    "cat": "Next steps",
+    "example": "We'll come back to you on that once we have confirmation.",
+    "level": 2
+  },
+  {
+    "id": 37,
+    "en": "As a next step...",
+    "fr": "Comme prochaine étape...",
+    "cat": "Next steps",
+    "example": "As a next step, we'll review the requirements.",
+    "level": 2
+  },
+  {
+    "id": 38,
+    "en": "The next step would be...",
+    "fr": "La prochaine étape serait...",
+    "cat": "Next steps",
+    "example": "The next step would be to validate the target workflow.",
+    "level": 2
+  },
+  {
+    "id": 39,
+    "en": "Once we receive this, we can move forward.",
+    "fr": "Une fois que nous aurons reçu cela, nous pourrons avancer.",
+    "cat": "Next steps",
+    "example": "Once we receive this, we can move forward with the next phase.",
+    "level": 2
+  },
+  {
+    "id": 40,
+    "en": "I think we've covered the main points.",
+    "fr": "Je pense que nous avons couvert les principaux points.",
+    "cat": "Closing",
+    "example": "I think we've covered the main points for today.",
+    "level": 2
+  },
+  {
+    "id": 41,
+    "en": "Just to summarize the next steps...",
+    "fr": "Juste pour résumer les prochaines étapes...",
+    "cat": "Closing",
+    "example": "Just to summarize the next steps, we'll check the open questions.",
+    "level": 2
+  },
+  {
+    "id": 42,
+    "en": "Is there anything else you'd like to discuss?",
+    "fr": "Y a-t-il autre chose dont vous aimeriez discuter ?",
+    "cat": "Closing",
+    "example": "Is there anything else you'd like to discuss before we close?",
+    "level": 2
+  },
+  {
+    "id": 43,
+    "en": "Thanks everyone for joining.",
+    "fr": "Merci à tous d’être présents.",
+    "cat": "Opening",
+    "example": "Thanks everyone for joining today.",
+    "level": 2
+  },
+  {
+    "id": 44,
+    "en": "The purpose of today's meeting is...",
+    "fr": "L’objectif de la réunion d’aujourd’hui est...",
+    "cat": "Opening",
+    "example": "The purpose of today's meeting is to review the current situation.",
+    "level": 2
+  },
+  {
+    "id": 45,
+    "en": "Before we start...",
+    "fr": "Avant de commencer...",
+    "cat": "Opening",
+    "example": "Before we start, maybe we can quickly introduce ourselves.",
+    "level": 2
+  },
+  {
+    "id": 46,
+    "en": "To give you a bit of background...",
+    "fr": "Pour vous donner un peu de contexte...",
+    "cat": "Opening",
+    "example": "To give you a bit of background, we've already reviewed the current process.",
+    "level": 2
+  },
+  {
+    "id": 47,
+    "en": "Following our previous discussion...",
+    "fr": "À la suite de notre précédente discussion...",
+    "cat": "Meeting",
+    "example": "Following our previous discussion, we've reviewed the options internally.",
+    "level": 2
+  },
+  {
+    "id": 48,
+    "en": "Based on the information we have...",
+    "fr": "Sur la base des informations dont nous disposons...",
+    "cat": "Meeting",
+    "example": "Based on the information we have, this is the best option today.",
+    "level": 2
+  },
+  {
+    "id": 49,
+    "en": "From what I understand...",
+    "fr": "D’après ce que je comprends...",
+    "cat": "Clarification",
+    "example": "From what I understand, timing is the main concern.",
+    "level": 2
+  },
+  {
+    "id": 50,
+    "en": "When it comes to pricing...",
+    "fr": "En ce qui concerne le prix...",
+    "cat": "Negotiation",
+    "example": "When it comes to pricing, let me explain the rationale behind the proposal.",
+    "level": 2
+  },
+  {
+    "id": 51,
+    "en": "In terms of timing...",
+    "fr": "En termes de calendrier...",
+    "cat": "Meeting",
+    "example": "In terms of timing, we still need internal confirmation.",
+    "level": 2
+  },
+  {
+    "id": 52,
+    "en": "From a customer perspective...",
+    "fr": "Du point de vue du client...",
+    "cat": "Value",
+    "example": "From a customer perspective, the key benefit is simplicity.",
+    "level": 2
+  },
+  {
+    "id": 53,
+    "en": "From a commercial perspective...",
+    "fr": "D’un point de vue commercial...",
+    "cat": "Commercial",
+    "example": "From a commercial perspective, this is a sustainable option.",
+    "level": 2
+  },
+  {
+    "id": 54,
+    "en": "From a technical perspective...",
+    "fr": "D’un point de vue technique...",
+    "cat": "Technical",
+    "example": "From a technical perspective, we need to validate the integration.",
+    "level": 2
+  },
+  {
+    "id": 55,
+    "en": "We need to understand your requirements.",
+    "fr": "Nous devons comprendre vos besoins.",
+    "cat": "Discovery",
+    "example": "We need to understand your requirements before proposing the target setup.",
+    "level": 2
+  },
+  {
+    "id": 56,
+    "en": "We need to clarify this point.",
+    "fr": "Nous devons clarifier ce point.",
+    "cat": "Clarification",
+    "example": "We need to clarify this point before making a commitment.",
+    "level": 2
+  },
+  {
+    "id": 57,
+    "en": "We need to assess the impact.",
+    "fr": "Nous devons évaluer l’impact.",
+    "cat": "Technical",
+    "example": "We need to assess the impact on the current workflow.",
+    "level": 2
+  },
+  {
+    "id": 58,
+    "en": "We need to determine the best approach.",
+    "fr": "Nous devons déterminer la meilleure approche.",
+    "cat": "Meeting",
+    "example": "We need to determine the best approach together.",
+    "level": 2
+  },
+  {
+    "id": 59,
+    "en": "We've reviewed your request internally.",
+    "fr": "Nous avons examiné votre demande en interne.",
+    "cat": "Negotiation",
+    "example": "We've reviewed your request internally and considered the available options.",
+    "level": 2
+  },
+  {
+    "id": 60,
+    "en": "I understand your concern.",
+    "fr": "Je comprends votre préoccupation.",
+    "cat": "Negotiation",
+    "example": "I understand your concern regarding the proposed increase.",
+    "level": 2
+  },
+  {
+    "id": 61,
+    "en": "I understand your point.",
+    "fr": "Je comprends votre point de vue.",
+    "cat": "Negotiation",
+    "example": "I understand your point. Let me explain our approach.",
+    "level": 2
+  },
+  {
+    "id": 62,
+    "en": "That's absolutely something we can discuss.",
+    "fr": "C’est tout à fait un point dont nous pouvons discuter.",
+    "cat": "Negotiation",
+    "example": "That's absolutely something we can discuss together.",
+    "level": 2
+  },
+  {
+    "id": 63,
+    "en": "We believe this is a fair proposal.",
+    "fr": "Nous pensons qu’il s’agit d’une proposition équitable.",
+    "cat": "Negotiation",
+    "example": "We believe this is a fair proposal for both sides.",
+    "level": 2
+  },
+  {
+    "id": 64,
+    "en": "This is the best option we can offer.",
+    "fr": "C’est la meilleure option que nous pouvons proposer.",
+    "cat": "Negotiation",
+    "example": "Based on our internal review, this is the best option we can offer.",
+    "level": 2
+  },
+  {
+    "id": 65,
+    "en": "In return, we would need...",
+    "fr": "En contrepartie, nous aurions besoin de...",
+    "cat": "Negotiation",
+    "example": "In return, we would need a longer commitment.",
+    "level": 2
+  },
+  {
+    "id": 66,
+    "en": "This would be subject to internal approval.",
+    "fr": "Cela serait soumis à une validation interne.",
+    "cat": "Negotiation",
+    "example": "This would be subject to internal approval.",
+    "level": 2
+  },
+  {
+    "id": 67,
+    "en": "Your contract is coming up for renewal.",
+    "fr": "Votre contrat arrive à échéance pour renouvellement.",
+    "cat": "Renewal",
+    "example": "Your contract is coming up for renewal, so I'd like to review the next steps.",
+    "level": 2
+  },
+  {
+    "id": 68,
+    "en": "I'd like to discuss the upcoming renewal.",
+    "fr": "J’aimerais discuter du prochain renouvellement.",
+    "cat": "Renewal",
+    "example": "I'd like to discuss the upcoming renewal and the available options.",
+    "level": 2
+  },
+  {
+    "id": 69,
+    "en": "The proposal covers...",
+    "fr": "La proposition couvre...",
+    "cat": "Renewal",
+    "example": "The proposal covers the next contract period.",
+    "level": 2
+  },
+  {
+    "id": 70,
+    "en": "We've reviewed the renewal internally.",
+    "fr": "Nous avons examiné le renouvellement en interne.",
+    "cat": "Renewal",
+    "example": "We've reviewed the renewal internally and can now share the proposal.",
+    "level": 2
+  },
+  {
+    "id": 71,
+    "en": "How are you managing this today?",
+    "fr": "Comment gérez-vous cela aujourd’hui ?",
+    "cat": "Discovery",
+    "example": "How are you managing this today across your different sites?",
+    "level": 3
+  },
+  {
+    "id": 72,
+    "en": "Which teams are involved?",
+    "fr": "Quelles équipes sont impliquées ?",
+    "cat": "Discovery",
+    "example": "Which teams are involved in this process today?",
+    "level": 3
+  },
+  {
+    "id": 73,
+    "en": "Is this currently a manual process?",
+    "fr": "S’agit-il actuellement d’un processus manuel ?",
+    "cat": "Discovery",
+    "example": "Is this currently a manual process for your team?",
+    "level": 3
+  },
+  {
+    "id": 74,
+    "en": "Where do you see the biggest gaps?",
+    "fr": "Où voyez-vous les principaux écarts ?",
+    "cat": "Discovery",
+    "example": "Where do you see the biggest gaps in the current setup?",
+    "level": 3
+  },
+  {
+    "id": 75,
+    "en": "What would make the biggest difference for your team?",
+    "fr": "Qu’est-ce qui ferait la plus grande différence pour votre équipe ?",
+    "cat": "Value",
+    "example": "What would make the biggest difference for your team on a daily basis?",
+    "level": 3
+  },
+  {
+    "id": 76,
+    "en": "Let's go through the different options.",
+    "fr": "Passons en revue les différentes options.",
+    "cat": "Meeting",
+    "example": "Let's go through the different options one by one.",
+    "level": 3
+  },
+  {
+    "id": 77,
+    "en": "Let me walk you through the process.",
+    "fr": "Laissez-moi vous expliquer le processus étape par étape.",
+    "cat": "Meeting",
+    "example": "Let me walk you through the process from start to finish.",
+    "level": 3
+  },
+  {
+    "id": 78,
+    "en": "We can set up another meeting.",
+    "fr": "Nous pouvons organiser une autre réunion.",
+    "cat": "Next steps",
+    "example": "We can set up another meeting with the technical team.",
+    "level": 3
+  },
+  {
+    "id": 79,
+    "en": "We can move forward with the next step.",
+    "fr": "Nous pouvons avancer vers l’étape suivante.",
+    "cat": "Next steps",
+    "example": "Once validated, we can move forward with the next step.",
+    "level": 3
+  },
+  {
+    "id": 80,
+    "en": "I'll reach out to the relevant team.",
+    "fr": "Je vais contacter l’équipe concernée.",
+    "cat": "Next steps",
+    "example": "I'll reach out to the relevant team and come back to you.",
+    "level": 3
+  },
+  {
+    "id": 81,
+    "en": "We need to figure out the best approach.",
+    "fr": "Nous devons trouver la meilleure approche.",
+    "cat": "Meeting",
+    "example": "We need to figure out the best approach for your use case.",
+    "level": 3
+  },
+  {
+    "id": 82,
+    "en": "This is part of the roadmap.",
+    "fr": "Cela fait partie de la feuille de route.",
+    "cat": "Product",
+    "example": "This is part of the roadmap, but I can't confirm the timing today.",
+    "level": 3
+  },
+  {
+    "id": 83,
+    "en": "We're currently working on this.",
+    "fr": "Nous travaillons actuellement sur ce sujet.",
+    "cat": "Product",
+    "example": "We're currently working on this capability.",
+    "level": 3
+  },
+  {
+    "id": 84,
+    "en": "We don't have a confirmed timeline yet.",
+    "fr": "Nous n’avons pas encore de calendrier confirmé.",
+    "cat": "Product",
+    "example": "We don't have a confirmed timeline yet, so I don't want to overcommit.",
+    "level": 3
+  },
+  {
+    "id": 85,
+    "en": "As soon as we have more information, we'll let you know.",
+    "fr": "Dès que nous aurons plus d’informations, nous vous tiendrons informés.",
+    "cat": "Product",
+    "example": "As soon as we have more information, we'll let you know.",
+    "level": 3
+  },
+  {
+    "id": 86,
+    "en": "We need to align internally.",
+    "fr": "Nous devons nous aligner en interne.",
+    "cat": "Internal",
+    "example": "We need to align internally before confirming the final approach.",
+    "level": 3
+  },
+  {
+    "id": 87,
+    "en": "Let's focus on the customer outcome.",
+    "fr": "Concentrons-nous sur le résultat client.",
+    "cat": "Value",
+    "example": "Let's focus on the customer outcome rather than the feature alone.",
+    "level": 3
+  },
+  {
+    "id": 88,
+    "en": "This can help streamline the process.",
+    "fr": "Cela peut aider à fluidifier le processus.",
+    "cat": "AI",
+    "example": "This can help streamline the process and reduce manual effort.",
+    "level": 3
+  },
+  {
+    "id": 89,
+    "en": "This can improve accuracy.",
+    "fr": "Cela peut améliorer la précision.",
+    "cat": "AI",
+    "example": "Automation can improve accuracy and consistency.",
+    "level": 3
+  },
+  {
+    "id": 90,
+    "en": "This can be automated.",
+    "fr": "Cela peut être automatisé.",
+    "cat": "AI",
+    "example": "Part of this workflow can be automated.",
+    "level": 3
+  },
+  {
+    "id": 91,
+    "en": "This is an end-to-end process.",
+    "fr": "Il s’agit d’un processus de bout en bout.",
+    "cat": "AI",
+    "example": "This is an end-to-end process from collection to validation.",
+    "level": 3
+  },
+  {
+    "id": 92,
+    "en": "We can support you during the transition.",
+    "fr": "Nous pouvons vous accompagner pendant la transition.",
+    "cat": "Migration",
+    "example": "We can support you during the transition and answer the open questions.",
+    "level": 3
+  },
+  {
+    "id": 93,
+    "en": "The first step is to understand the current setup.",
+    "fr": "La première étape consiste à comprendre la configuration actuelle.",
+    "cat": "Migration",
+    "example": "The first step is to understand the current setup and critical workflows.",
+    "level": 3
+  },
+  {
+    "id": 94,
+    "en": "From there, we'll identify the main differences.",
+    "fr": "À partir de là, nous identifierons les principales différences.",
+    "cat": "Migration",
+    "example": "From there, we'll identify the main differences and open points.",
+    "level": 3
+  },
+  {
+    "id": 95,
+    "en": "Some functionalities may work differently.",
+    "fr": "Certaines fonctionnalités peuvent fonctionner différemment.",
+    "cat": "Migration",
+    "example": "Some functionalities may work differently in the target platform.",
+    "level": 3
+  },
+  {
+    "id": 96,
+    "en": "Which functionalities are critical for your team?",
+    "fr": "Quelles fonctionnalités sont essentielles pour votre équipe ?",
+    "cat": "Migration",
+    "example": "Which functionalities are critical for your team today?",
+    "level": 3
+  },
+  {
+    "id": 97,
+    "en": "We'll review this internally and come back to you.",
+    "fr": "Nous allons examiner cela en interne et revenir vers vous.",
+    "cat": "Next steps",
+    "example": "We'll review this internally and come back to you with a clear answer.",
+    "level": 3
+  }
+]

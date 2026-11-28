@@ -1,0 +1,9 @@
+{
+  "name": "3E English Immersion Lab",
+  "short_name": "3E English",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071525",
+  "theme_color": "#071525",
+  "description": "Application personnelle d’anglais professionnel: rappel actif, audio, bibliothèque et simulations Emma."
+}
