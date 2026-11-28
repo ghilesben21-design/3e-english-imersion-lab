@@ -1,4 +1,4 @@
-const CACHE='3e-english-v3-coach';
+const CACHE='3e-english-v4-coach';
 const FILES=['./','./index.html','./styles.css','./app.js','./data.json','./master-library.json','./manifest.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE&&k.startsWith('3e')).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
